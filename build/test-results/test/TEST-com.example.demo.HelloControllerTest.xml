@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.demo.HelloControllerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-12-01T13:20:22.182Z" hostname="runnervmg1sw1" time="0.113">
+  <properties/>
+  <testcase name="일반적인 경우인 Hello, World!는 테스트한다 (커버리지 확보)" classname="com.example.demo.HelloControllerTest" time="0.113"/>
+  <system-out><![CDATA[2025-12-01T13:20:21.894Z  INFO 2455 --- [demo] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.demo.HelloControllerTest]: HelloControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-12-01T13:20:21.913Z  INFO 2455 --- [demo] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.demo.DemoApplication for test class com.example.demo.HelloControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.0)
+
+2025-12-01T13:20:21.955Z  INFO 2455 --- [demo] [    Test worker] com.example.demo.HelloControllerTest     : Starting HelloControllerTest using Java 21.0.9 with PID 2455 (started by runner in /home/runner/work/demo/demo)
+2025-12-01T13:20:21.955Z  INFO 2455 --- [demo] [    Test worker] com.example.demo.HelloControllerTest     : No active profile set, falling back to 1 default profile: "default"
+2025-12-01T13:20:22.157Z  INFO 2455 --- [demo] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-01T13:20:22.158Z  INFO 2455 --- [demo] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-01T13:20:22.160Z  INFO 2455 --- [demo] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-01T13:20:22.177Z  INFO 2455 --- [demo] [    Test worker] com.example.demo.HelloControllerTest     : Started HelloControllerTest in 0.26 seconds (process running for 4.782)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
