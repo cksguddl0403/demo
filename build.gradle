@@ -1,0 +1,58 @@
+plugins {
+	id 'java'
+	id 'org.springframework.boot' version '4.0.0'
+	id 'io.spring.dependency-management' version '1.1.7'
+    id 'jacoco' // 코드 커버리지(JaCoCo)
+}
+
+group = 'com.example'
+version = '0.0.1-SNAPSHOT'
+description = 'Demo project for Spring Boot'
+
+java {
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(21)
+	}
+}
+
+// JaCoCo 설정
+jacocoTestReport {
+    dependsOn test
+    reports {
+        xml.required = true
+        html.required = true
+        csv.required = true
+    }
+
+    afterEvaluate {
+        classDirectories.setFrom(
+                files(classDirectories.files.collect { dir ->
+                    fileTree(
+                            dir: dir,
+                            exclude: [
+                                    '**/Q*.class', // QueryDSL Q타입 제외
+                                    '**/dto/**',
+                                    '**/mapper/**',
+                                    '**/*Application*.class', // Application 클래스 제외
+                                    '**/*Initializer*.class'   // Initializer 클래스 제외
+                            ]
+                    )
+                })
+        )
+    }
+}
+
+repositories {
+	mavenCentral()
+}
+
+dependencies {
+	implementation 'org.springframework.boot:spring-boot-starter-webmvc'
+	testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test') {
+	useJUnitPlatform()
+    finalizedBy 'jacocoTestReport' // test 후 JaCoCo 리포트
+}
